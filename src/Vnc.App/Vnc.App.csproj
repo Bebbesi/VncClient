@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>VncSuite</AssemblyName>
+    <RootNamespace>Vnc.App</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="app.ico" />
+    <ProjectReference Include="..\Vnc.Protocol\Vnc.Protocol.csproj" />
+    <ProjectReference Include="..\Vnc.Host\Vnc.Host.csproj" />
+  </ItemGroup>
+</Project>

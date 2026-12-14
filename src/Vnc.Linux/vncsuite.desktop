@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=VNC
+Comment=View another computer, or share this one
+Exec=vncsuite
+Icon=vncsuite
+Terminal=false
+Categories=Network;RemoteAccess;
+Keywords=remote;desktop;share;
+StartupWMClass=vncsuite

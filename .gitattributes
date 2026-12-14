@@ -1,0 +1,5 @@
+* text=auto
+# Run on Linux, so they keep Unix line endings wherever they are checked out.
+*.sh text eol=lf
+*.desktop text eol=lf
+*.ico binary

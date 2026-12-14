@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>vncsuite</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- Published as one program that carries its own runtime; see the README. -->
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Vnc.Wayland\Vnc.Wayland.csproj" />
+    <Compile Include="..\Vnc.App\Settings.cs" Link="Settings.cs" />
+    <EmbeddedResource Include="style.css" LogicalName="style.css" />
+    <None Include="install.sh;vncsuite.desktop;vncsuite.svg" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

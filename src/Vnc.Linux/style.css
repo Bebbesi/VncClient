@@ -1,0 +1,81 @@
+window, popover > contents {
+    background-color: #0e0e0e;
+    color: #e8e8e8;
+    font-size: 13px;
+}
+
+* {
+    box-shadow: none;
+    text-shadow: none;
+    outline-color: #808080;
+}
+
+headerbar {
+    background: #141414;
+    border-bottom: 1px solid #282828;
+    min-height: 36px;
+    padding: 0 4px;
+}
+
+label.heading { font-size: 18px; font-weight: 600; }
+label.title { font-weight: 600; font-size: 12px; }
+label.muted { color: #8a8a8a; font-size: 12px; }
+label.error { color: #e8e8e8; font-size: 12px; }
+
+button, entry, passwordentry, dropdown > button {
+    background: #181818;
+    color: #e8e8e8;
+    border: 1px solid #3d3d3d;
+    border-radius: 2px;
+    min-height: 28px;
+}
+
+button:hover, dropdown > button:hover { background: #222222; }
+button:active { background: #2c2c2c; }
+button:disabled, entry:disabled, passwordentry:disabled, dropdown:disabled, checkbutton:disabled { opacity: 0.4; }
+
+button.primary { background: #ededed; border-color: #ededed; color: #0e0e0e; font-weight: 600; }
+button.primary:hover { background: #ffffff; }
+button.primary:active { background: #c4c4c4; }
+
+headerbar button, button.tool {
+    background: transparent;
+    border-color: transparent;
+    color: #c4c4c4;
+    font-size: 12px;
+}
+headerbar button:hover, button.tool:hover { background: #222222; color: #e8e8e8; }
+headerbar button:checked, button.tool:checked, headerbar button.current { background: #2c2c2c; color: #e8e8e8; }
+
+.sidebar { background: #141414; border-right: 1px solid #282828; padding-top: 12px; }
+.sidebar button {
+    background: transparent;
+    border: 0 solid transparent;
+    border-left-width: 2px;
+    border-radius: 0;
+    color: #8a8a8a;
+    min-height: 34px;
+}
+.sidebar button label { margin-left: 8px; }
+.sidebar button:hover { color: #e8e8e8; }
+.sidebar button:checked { background: #222222; border-left-color: #ededed; color: #e8e8e8; }
+
+entry:focus-within, passwordentry:focus-within { border-color: #ededed; outline: none; }
+selection { background: #777777; color: #ffffff; }
+
+checkbutton check {
+    background: #181818;
+    border: 1px solid #3d3d3d;
+    border-radius: 2px;
+    color: #0e0e0e;
+}
+checkbutton check:checked { background: #ededed; border-color: #ededed; color: #0e0e0e; }
+
+list { background: #141414; border: 1px solid #282828; border-radius: 2px; }
+list > row { padding: 7px 10px; }
+list > row:hover { background: #222222; }
+list > row:selected, popover listview > row:selected { background: #2c2c2c; color: #e8e8e8; }
+popover > contents { border: 1px solid #3d3d3d; border-radius: 2px; background: #181818; }
+
+.address { font-family: monospace; background: #141414; border: 1px solid #282828; padding: 8px 10px; }
+.view { background: #000000; }
